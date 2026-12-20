@@ -2,7 +2,6 @@
 //  File.swift
 //  
 //
-//  Created by Christian Dominguez on 17/6/22.
 //
 
 import SceneKitPlus
